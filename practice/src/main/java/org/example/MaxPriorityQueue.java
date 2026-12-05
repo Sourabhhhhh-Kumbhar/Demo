@@ -13,8 +13,8 @@ public class MaxPriorityQueue
         maxPQ.add(20);
         maxPQ.add(30);
 
-        System.out.println(maxPQ.poll());
-        System.out.println(maxPQ.peek());
-        System.out.println(maxPQ.poll());
+        System.out.println(maxPQ.peek());       //50
+        System.out.println(maxPQ.poll());       //50
+        System.out.println(maxPQ.poll());       //20riority\
     }
 }
