@@ -28,5 +28,6 @@ public class DemoCheckIfPrime
         boolean result = CheckPrime.isPrime(n);
 
         System.out.println("Is " + n + "Prime?? " + result);
+
     }
 }
