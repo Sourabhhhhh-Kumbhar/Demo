@@ -25,5 +25,6 @@ public class DemoArrayList
         }
 
         System.out.println(fruits);
+
     }
 }
